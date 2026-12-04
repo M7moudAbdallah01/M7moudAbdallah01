@@ -82,13 +82,7 @@ Computer Science student at **Helwan University** with a strong focus on **offen
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M7moudAbdallah01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages" width="60%" />
-
-
-Optional: 3D contribution graph.
-It only works after you set up the "profile-3d-contrib" GitHub Action in your
-profile repo, which generates the SVG file. Otherwise the image will be broken.
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M7moudAbdallah01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages" width="70%" />
 
 
 </div>
