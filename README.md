@@ -82,7 +82,10 @@ Computer Science student at **Helwan University** with a strong focus on **offen
 
 <br>
 
-## 💻 Most Used Languages
+
+
+
+</div>
 
 <p align="center">
   <img 
@@ -90,9 +93,6 @@ Computer Science student at **Helwan University** with a strong focus on **offen
     alt="Most Used Languages"
   />
 </p>
-
-</div>
-
 ---
 
 
