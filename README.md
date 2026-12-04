@@ -82,8 +82,6 @@ Computer Science student at **Helwan University** with a strong focus on **offen
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M7moudAbdallah01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages" width="70%" />
-
 ## 💻 Most Used Languages
 
 <p align="center">
