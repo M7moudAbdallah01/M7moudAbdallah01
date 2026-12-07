@@ -83,9 +83,6 @@ Computer Science student at **Helwan University** with a strong focus on **offen
 <br>
 
 
----
-
-
 ### 📈 GitHub Activity Graph
 
 <p align="center">
