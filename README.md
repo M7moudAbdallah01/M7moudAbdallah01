@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:79A7FF&height=200&section=header&text=Mahmoud%20Abdallah&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Penetration%20Tester%20%7C%20Bug%20Bounty%20Hunter&descAlignY=58&descSize=18" width="100%"/>
 
 ## <b>السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ ✨</b>
